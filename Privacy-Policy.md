@@ -1,0 +1,1 @@
+Our extension does not collect any personal data. However, it does rely on third-party services to provide certain functionalities. For instance, your location information is sent to the weather API provided by OpenWeatherMap (https://openweathermap.org) to determine and display local weather information.
